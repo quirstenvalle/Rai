@@ -1,0 +1,49 @@
+:root {
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+  --body-font: "Segoe UI", "Helvetica Neue", sans-serif;
+  --heading-font:
+    "Iowan Old Style", "Baskerville Old Face", Baskerville, Georgia, serif;
+  color: #433c3a;
+  background: #faf8f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 400;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: #faf8f5;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  color: inherit;
+}
+
+::selection {
+  color: #4b3b38;
+  background: #e8d1cc;
+}

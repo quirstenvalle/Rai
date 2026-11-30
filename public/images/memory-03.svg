@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="760" viewBox="0 0 640 760" fill="none">
+  <defs>
+    <linearGradient id="twilight" x1="320" y1="0" x2="320" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0C9CC"/><stop offset=".55" stop-color="#E8B7BE"/><stop offset="1" stop-color="#B18B9B"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#twilight)" d="M0 0h640v760H0z"/>
+  <circle cx="455" cy="217" r="58" fill="#FFF0D9" fill-opacity=".9"/>
+  <circle cx="455" cy="217" r="85" fill="#FFF0D9" fill-opacity=".17"/>
+  <path d="M0 520h62V368h82v152h48V307h80v213h49V388h84v132h51V332h78v188h46V424h60v336H0V520Z" fill="#8B6B7F" fill-opacity=".76"/>
+  <path d="M0 592h82v-74h55v74h56v-50h67v50h62v-79h64v79h49v-42h67v42h52v-91h62v259H0V592Z" fill="#70586D"/>
+  <g fill="#FBE8D7" fill-opacity=".9">
+    <rect x="83" y="406" width="16" height="31" rx="8"/><rect x="111" y="406" width="16" height="31" rx="8"/>
+    <rect x="211" y="343" width="16" height="31" rx="8"/><rect x="242" y="343" width="16" height="31" rx="8"/>
+    <rect x="346" y="420" width="17" height="28" rx="8"/><rect x="373" y="420" width="17" height="28" rx="8"/>
+    <rect x="474" y="367" width="17" height="30" rx="8"/><rect x="503" y="367" width="17" height="30" rx="8"/>
+    <rect x="549" y="451" width="14" height="25" rx="7"/><rect x="572" y="451" width="14" height="25" rx="7"/>
+  </g>
+  <path d="M0 664c124-23 209-19 311 9 112 31 206 30 329 1v86H0v-96Z" fill="#5A4A62" fill-opacity=".76"/>
+  <g fill="#FFF5E7" fill-opacity=".8"><circle cx="114" cy="169" r="3"/><circle cx="221" cy="116" r="2"/><circle cx="307" cy="201" r="3"/><circle cx="551" cy="112" r="2"/><circle cx="88" cy="271" r="2"/></g>
+</svg>
