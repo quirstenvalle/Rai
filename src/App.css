@@ -18,10 +18,20 @@ main {
   width: 100%;
   height: 76px;
   padding: 0 clamp(24px, 6vw, 88px);
-  border-bottom: 1px solid #e8dfd8;
-  background: rgba(250, 248, 245, 0.96);
+  border-bottom: 1px solid rgba(150, 101, 106, 0.28);
+  background-color: rgba(250, 248, 245, 0.68);
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.84),
+    rgba(255, 255, 255, 0.28) 42%,
+    rgba(150, 101, 106, 0.2) 100%
+  );
   color: #4a4140;
-  backdrop-filter: blur(14px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 6px 22px rgba(63, 48, 42, 0.09);
+  -webkit-backdrop-filter: blur(24px) saturate(125%);
+  backdrop-filter: blur(24px) saturate(125%);
 }
 
 .brand {
@@ -402,10 +412,21 @@ a:focus-visible {
   width: 100%;
   padding: 8px;
   overflow: hidden;
-  border: 1px solid #e9e1da;
+  border: 1px solid rgba(150, 101, 106, 0.32);
   border-radius: 2px;
-  background: #fff;
-  box-shadow: 0 8px 22px rgba(63, 48, 42, 0.07);
+  background-color: rgba(255, 255, 255, 0.58);
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.88),
+    rgba(255, 255, 255, 0.24) 48%,
+    rgba(150, 101, 106, 0.2) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.32),
+    0 12px 26px rgba(63, 48, 42, 0.14);
+  -webkit-backdrop-filter: blur(16px) saturate(120%);
+  backdrop-filter: blur(16px) saturate(120%);
   cursor: zoom-in;
 }
 
@@ -610,9 +631,20 @@ a:focus-visible {
 .story-note {
   max-width: 300px;
   padding: 20px 22px;
-  border: 1px solid #e6d9d2;
-  background: rgba(250, 248, 245, 0.78);
-  box-shadow: 0 7px 19px rgba(63, 48, 42, 0.035);
+  border: 1px solid rgba(150, 101, 106, 0.32);
+  background-color: rgba(250, 248, 245, 0.42);
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.88),
+    rgba(255, 255, 255, 0.24) 46%,
+    rgba(150, 101, 106, 0.18) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.3),
+    0 14px 28px rgba(63, 48, 42, 0.13);
+  -webkit-backdrop-filter: blur(18px) saturate(120%);
+  backdrop-filter: blur(18px) saturate(120%);
 }
 
 .story-moment:nth-child(odd) .story-marker {
@@ -859,14 +891,27 @@ a:focus-visible {
 
 .button-outline {
   margin-top: 25px;
-  border-color: #a98a80;
+  border-color: rgba(150, 101, 106, 0.38);
   color: #66514c;
-  background: rgba(255, 255, 255, 0.68);
+  background-color: rgba(255, 255, 255, 0.48);
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.88),
+    rgba(255, 255, 255, 0.22) 50%,
+    rgba(150, 101, 106, 0.2) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    0 5px 14px rgba(63, 48, 42, 0.06);
+  -webkit-backdrop-filter: blur(14px) saturate(118%);
+  backdrop-filter: blur(14px) saturate(118%);
 }
 
 .button-outline:hover {
-  background: #fffdfa;
-  box-shadow: 0 7px 17px rgba(68, 51, 45, 0.1);
+  background-color: rgba(255, 253, 250, 0.84);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    0 7px 17px rgba(68, 51, 45, 0.1);
 }
 
 .letter-aside {
@@ -926,17 +971,33 @@ a:focus-visible {
   position: relative;
   min-height: 225px;
   padding: 30px 27px;
-  border: 1px solid #e8e0d9;
-  background: #fcfaf7;
-  box-shadow: 0 7px 19px rgba(63, 48, 42, 0.045);
+  border: 1px solid rgba(150, 101, 106, 0.34);
+  background-color: rgba(252, 250, 247, 0.42);
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.9),
+    rgba(255, 255, 255, 0.24) 46%,
+    rgba(150, 101, 106, 0.18) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.32),
+    0 15px 32px rgba(63, 48, 42, 0.15);
+  -webkit-backdrop-filter: blur(18px) saturate(120%);
+  backdrop-filter: blur(18px) saturate(120%);
   transition:
     transform 220ms ease,
+    background-color 220ms ease,
+    border-color 220ms ease,
     box-shadow 220ms ease;
 }
 
 .reason-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 11px 22px rgba(63, 48, 42, 0.08);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.32),
+    0 17px 34px rgba(63, 48, 42, 0.18);
 }
 
 .reason-icon {
@@ -985,8 +1046,20 @@ a:focus-visible {
   max-width: 720px;
   margin: 0 auto;
   padding: 76px 35px 67px;
-  border: 1px solid #dfd2ca;
-  background: rgba(250, 248, 245, 0.75);
+  border: 1px solid rgba(150, 101, 106, 0.34);
+  background-color: rgba(250, 248, 245, 0.4);
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.9),
+    rgba(255, 255, 255, 0.24) 48%,
+    rgba(150, 101, 106, 0.18) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.32),
+    0 18px 40px rgba(63, 48, 42, 0.16);
+  -webkit-backdrop-filter: blur(20px) saturate(120%);
+  backdrop-filter: blur(20px) saturate(120%);
   text-align: center;
 }
 
@@ -1279,9 +1352,14 @@ a:focus-visible {
   position: relative;
   width: min(620px, 100%);
   padding: 16px 16px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
   border-radius: 6px;
-  background: #faf8f5;
-  box-shadow: 0 25px 90px rgba(20, 10, 14, 0.35);
+  background: rgba(250, 248, 245, 0.92);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.92),
+    0 25px 90px rgba(20, 10, 14, 0.35);
+  -webkit-backdrop-filter: blur(16px) saturate(110%);
+  backdrop-filter: blur(16px) saturate(110%);
 }
 
 .lightbox-content img {
